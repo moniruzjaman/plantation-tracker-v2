@@ -22,8 +22,24 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Plantation Tracker v2 - Satellite + Carbon Command Center",
-  description: "Satellite-powered plantation monitoring with AI mortality detection and IPCC/Verra VM0047 carbon accounting.",
+  metadataBase: new URL("https://plantation-tracker-v2.vercel.app"),
+  title: "Plantation Tracker — Satellite + Carbon Command Center",
+  description: "Monitor plantations, track tree survival and growth, and support transparent carbon accounting.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "KrishiAI Plantation Tracker",
+    title: "Plantation Tracker — Satellite + Carbon Command Center",
+    description: "Monitor plantations, track tree survival and growth, and support transparent carbon accounting.",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "KrishiAI Plantation Tracker" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Plantation Tracker — Satellite + Carbon Command Center",
+    description: "Monitor plantations, track tree survival and growth, and support transparent carbon accounting.",
+    images: ["/opengraph-image"],
+  },
   icons: {
     icon: "https://z-cdn.chatglm.cn/z-ai/static/logo.svg",
   },
